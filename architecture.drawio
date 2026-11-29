@@ -1,18 +1,9 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Страница-1" id="YRh949-1RKIUHxnvb-8d">
-    <mxGraphModel dx="2676" dy="1762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1506" dy="1254" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="C-R7b7hUOMX20s3PErKr-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;LLM&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="180" x="40" y="1000" as="geometry" />
-        </mxCell>
-        <mxCell id="C-R7b7hUOMX20s3PErKr-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=right;" value="Подготовка данных (Data Engineering)" vertex="1">
-          <mxGeometry height="545" width="460" x="20" y="402" as="geometry" />
-        </mxCell>
-        <mxCell id="C-R7b7hUOMX20s3PErKr-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;align=right;" value="исходники" vertex="1">
-          <mxGeometry height="95" width="210" x="40" y="272.5" as="geometry" />
-        </mxCell>
         <mxCell id="C-R7b7hUOMX20s3PErKr-12" edge="1" parent="1" source="C-R7b7hUOMX20s3PErKr-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="C-R7b7hUOMX20s3PErKr-2" value="чанки">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
